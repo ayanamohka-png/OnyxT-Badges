@@ -4,7 +4,7 @@
     {
       "id": "owner",
       "users": [
-        "твой_ник_или_username"
+        "rei.developer"
       ],
       "style": "pill",
       "label": "OnyxT",
@@ -16,7 +16,7 @@
     {
       "id": "helper",
       "users": [
-        "ник_помощника"
+        "googlegemini"
       ],
       "style": "note",
       "label": "",
@@ -27,7 +27,7 @@
     {
       "id": "designer",
       "users": [
-        "ник_дизайнера"
+        "googlegemini"
       ],
       "style": "star",
       "label": "Art",
@@ -38,7 +38,7 @@
     {
       "id": "verified",
       "users": [
-        "ник_друга"
+        "helli_rachel"
       ],
       "style": "check",
       "label": "",
