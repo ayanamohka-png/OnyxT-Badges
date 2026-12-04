@@ -1,0 +1,50 @@
+{
+  "_comment": "Залей этот файл в публичный репозиторий на GitHub (например, OnyxT-badges/badges.json) и укажи raw-ссылку в OnyxT. Оставь поле colour пустым, чтобы бейдж автоматически подстраивался под выбранную тему/акцент пользователя!",
+  "badges": [
+    {
+      "id": "owner",
+      "users": [
+        "твой_ник_или_username"
+      ],
+      "style": "pill",
+      "label": "OnyxT",
+      "title": "Создатель OnyxT",
+      "text": "Создатель и владелец мода OnyxT",
+      "button": "Понятно",
+      "gradient": true
+    },
+    {
+      "id": "helper",
+      "users": [
+        "ник_помощника"
+      ],
+      "style": "note",
+      "label": "",
+      "title": "Помощник OnyxT",
+      "text": "Помог с разработкой и тестированием OnyxT",
+      "button": "Понятно"
+    },
+    {
+      "id": "designer",
+      "users": [
+        "ник_дизайнера"
+      ],
+      "style": "star",
+      "label": "Art",
+      "title": "Дизайнер OnyxT",
+      "text": "Участвовал в оформлении и создании иконок OnyxT",
+      "button": "Круто"
+    },
+    {
+      "id": "verified",
+      "users": [
+        "ник_друга"
+      ],
+      "style": "check",
+      "label": "",
+      "title": "Близкий круг OnyxT",
+      "text": "Выдано создателем мода OnyxT",
+      "button": "Понятно"
+    }
+  ]
+}
