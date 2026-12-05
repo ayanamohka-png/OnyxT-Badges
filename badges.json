@@ -45,6 +45,18 @@
       "title": "Близкий круг OnyxT",
       "text": "Выдано создателем мода OnyxT",
       "button": "Понятно"
+    },
+    {
+      "id": "pchol",
+      "users": [
+        "seal2035"
+      ],
+      "style": "pill",
+      "label": "Пчол",
+      "title": "Пчол",
+      "text": "Особый бейдж Пчол в OnyxT",
+      "button": "Понятно",
+      "colour": "#E5B83B"
     }
   ]
 }
